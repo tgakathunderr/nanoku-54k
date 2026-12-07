@@ -41,9 +41,9 @@ model-index:
 
 by **UnikAI Lab**
 
-<video src="https://raw.githubusercontent.com/tgakathunderr/nanoku-54k/main/assets/nanoku_launch.mp4" controls autoplay loop muted playsinline width="420"></video>
+<video src="https://huggingface.co/UnikAILab/nanoku-54k/resolve/main/assets/nanoku_launch.mp4" controls autoplay loop muted playsinline width="420"></video>
 
-[GitHub](https://github.com/tgakathunderr/nanoku-54k)
+[🤗 Hugging Face](https://huggingface.co/UnikAILab/nanoku-54k) · [GitHub](https://github.com/tgakathunderr/nanoku-54k)
 
 </div>
 
@@ -65,6 +65,9 @@ by **UnikAI Lab**
 ## Quick start
 
 ```bash
+# from Hugging Face
+git clone https://huggingface.co/UnikAILab/nanoku-54k
+# or from GitHub
 git clone https://github.com/tgakathunderr/nanoku-54k
 cd nanoku-54k
 pip install numpy numba torch
@@ -144,7 +147,7 @@ These are exactly Sudoku's four rules, so the rules are built into the architect
   title  = {Nanoku-54K: a 54K-parameter recurrent reasoning network for Sudoku},
   author = {UnikAI Lab},
   year   = {2026},
-  url    = {https://github.com/tgakathunderr/nanoku-54k}
+  url    = {https://huggingface.co/UnikAILab/nanoku-54k}
 }
 ```
 
