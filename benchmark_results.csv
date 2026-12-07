@@ -1,0 +1,6 @@
+test_set,n_total,n_neural,mean_clues,classic_mean_guesses,classic_median_guesses,guided_mean_guesses,guided_median_guesses,mean_guess_reduction_pct,puzzles_guided_fewer_or_equal_pct,hybrid_correct_pct,network_alone_solved_pct,network_cell_acc_hard_cells_pct,classic_ms,network_ms,guided_search_ms
+kaggle (easy),2000,500,33.8,0.0,0.0,0.0,0.0,,100.0,100.0,100.0,,0.03,70.2,0.04
+17-clue (held out),2000,500,17.0,5.9,1.5,3.2,1.0,46.0,88.6,100.0,85.8,89.3,0.07,73.4,0.14
+magictour top1465,1465,500,22.1,91.5,44.0,37.0,16.0,59.6,68.6,100.0,29.6,69.9,0.41,69.2,0.28
+forum hardest 1106,375,375,22.0,318.1,221.0,333.8,152.0,-4.9,57.9,100.0,0.0,43.2,1.97,64.6,2.0
+forum hardest 11+,2000,500,24.0,176.5,121.0,176.4,133.5,0.0,46.6,100.0,0.0,40.5,0.9,71.0,1.17
